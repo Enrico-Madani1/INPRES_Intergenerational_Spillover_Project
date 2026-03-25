@@ -1,0 +1,92 @@
+variable,description,class
+province,province,character
+prov,"province code, SUPAS 95",character
+distcode,"kabupaten code, SUPAS 95",character
+distname,kabupaten,character
+area,area,numeric
+m51471,number of boys 5-14 in 1971: census,numeric
+f51471,number of girls 5-14 in 1971: census,numeric
+pop71,population in 1971: census,numeric
+inp73s,"number of inpres schools constructed in 1973, bappenas",numeric
+inp73c,"cost of construction of inpres schools in 1973, bappenas",numeric
+inp74s,,numeric
+inp74c,,numeric
+pop73e,estimated population in 1973: 1971 census publications,numeric
+inp77s,,numeric
+inp77tr,number of inpres schools constructed in 1977 in the transmigration areas,numeric
+inp78s,,numeric
+inp78tr,,numeric
+inp75s,,numeric
+inp75tr,,numeric
+inp76s,,numeric
+inp76tr,,numeric
+sd7374p,"number of primary schools in 1973-74, source: ministry of education",numeric
+sd7879p,,numeric
+sd8384p,,numeric
+sd8889p,,numeric
+sd9394p,,numeric
+sd9596p,,numeric
+tea7374p,"number of teachers in primary schools in 1973-74, ministry of education",numeric
+tea7879p,,numeric
+tea8384p,,numeric
+tea8889p,,numeric
+tea9394p,,numeric
+tea9596p,,numeric
+sd7374l,"number of junior high schools in 1973-1974, MOE",numeric
+sd7879l,,numeric
+sd8384l,,numeric
+sd8889l,,numeric
+sd9394l,,numeric
+sd9596l,,numeric
+tea7374l,"number of junior higsh school teachers in 1973-74, MOE",numeric
+tea7879l,,numeric
+tea8384l,,numeric
+tea8889l,,numeric
+tea9394l,,numeric
+tea9596l,,numeric
+sd7374u,"number of senior higsh school teachers in 1973-74, MOE",numeric
+sd7879u,,numeric
+sd8384u,,numeric
+sd8889u,,numeric
+sd9394u,,numeric
+sd9596u,,numeric
+tea7374u,"number of teachers, MOE",numeric
+tea7879u,,numeric
+tea8384u,,numeric
+tea8889u,,numeric
+tea9394u,,numeric
+tea9596u,,numeric
+prop5,,numeric
+prop6,,numeric
+prop13,,numeric
+prop14,,numeric
+prop513,,numeric
+atsc71,"attending school, 1971",numeric
+ch71,number of children in 1971,numeric
+propch,,numeric
+prop712,,numeric
+sd7475,,numeric
+sd7576,,numeric
+sd7677,,numeric
+sd7778,,numeric
+sd7879,,numeric
+sd7980,,numeric
+sd7475d,,numeric
+sd7576d,,numeric
+sd7677d,,numeric
+sd7778d,,numeric
+sd7879d,,numeric
+sd7980d,,numeric
+birthpl,,numeric
+nin,# INPRES schools/ch71,numeric
+totin, # INPRES schools 1973-1978,numeric
+en71,"enrollment rate in the population, 1971",numeric
+wsppc,allocation of the water& san (73-78),numeric
+fiscpc,"fiscal capacity per capita, 71",numeric
+ch73e,"estimated number of children, 1973",numeric
+inp_sum,,numeric
+inp_rate,,numeric
+inp_rate71,,numeric
+distcode_93,bps_1993,character
+distcode_95,bps_1995,character
+birth_provdist,,numeric

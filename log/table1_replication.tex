@@ -1,0 +1,21 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+entry=none,label=none,
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+column{2,3,4,5,6,7}={}{halign=c,},
+column{1}={}{halign=l,},
+hline{4}={1,2,3,4,5,6,7}{solid, black, 0.05em},
+}                     %% tabularray inner close
+\toprule
+& All (A) & Male (A) & Female (A) & All (B) & Male (B) & Female (B) \\ \midrule %% TinyTableHeader
+Born 1963-1972 x INPRES & \num{0.024}* & \num{0.020} & \num{0.026}* & \num{0.032}*** & \num{0.022} & \num{0.040}** \\
+& (\num{0.013}) & (\num{0.014}) & (\num{0.016}) & (\num{0.012}) & (\num{0.016}) & (\num{0.016}) \\
+Num.Obs. & \num{14047} & \num{7099} & \num{6948} & \num{7779} & \num{3943} & \num{3836} \\
+R2 & \num{0.262} & \num{0.252} & \num{0.295} & \num{0.269} & \num{0.290} & \num{0.299} \\
+\bottomrule
+\end{talltblr}
+\end{table}

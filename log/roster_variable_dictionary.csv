@@ -1,0 +1,300 @@
+variable,description,class
+pidlink,Unique ID for individual,character
+wave,,numeric
+birth_provdist,,character
+survey_year,,numeric
+hhid93,HHID(93) EA+HHNUM+00,character
+pid,PID(=person),numeric
+pid93,PID(=person),numeric
+relation,,numeric
+married,,numeric
+mstatus,,numeric
+pid_dad,,numeric
+pid_mom,,numeric
+pid_carer,,numeric
+pid_spouse,,numeric
+relig,,numeric
+alive,,numeric
+in_hh,,numeric
+r_sex,,numeric
+r_dob_m,,numeric
+r_dob_y,,numeric
+r_age,,numeric
+r_work,,numeric
+r_salary,,numeric
+r_edu,,numeric
+r_edu_grade,,numeric
+r_insch,,numeric
+r_noedu,,numeric
+r_primary,,numeric
+r_jrhigh,,numeric
+r_jrvoc,,numeric
+r_srhigh,,numeric
+r_srvoc,,numeric
+r_coll,,numeric
+r_uni,,numeric
+r_adulta,,numeric
+r_adultb,,numeric
+r_openuni,,numeric
+r_islamsch,,numeric
+r_disablesch,,numeric
+r_madrasah,,numeric
+r_kinder,,numeric
+case,IFLS HOUSEHOLD NUMBER,numeric
+hhsize,TOTAL # OF HOUSEHOLD MEMBERS,numeric
+hhid,HHID(=case),character
+commid93,COMMUNITY ID TO MATCH IFLS2 COMMID93,character
+prov,,character
+dist,,character
+subdist,,numeric
+urban,,numeric
+ea,,numeric
+mg_birth,1.000000,"haven_labelled, vctrs_vctr, double"
+birth_prov,,character
+birth_dist,,character
+hhid97,97: HH identifier,character
+pid97,97: Person identifier,numeric
+member93,Current resident of HH (93),numeric
+member97,Current resident of HH (97),numeric
+sex,Sex of Respondent,"haven_labelled, vctrs_vctr, double"
+age_93,Age of Resp in 1993 (constructe,numeric
+age_97,Age of Resp in 1997 (constructe,numeric
+bth_yr,Birth YEAR - (Constructed) (97),numeric
+bth_mth,Birth MONTH - (Constructed) (97,numeric
+bth_day,Birth DAY - (Constructed) (97),numeric
+ar02_93,93: Relation to HH Head,"haven_labelled, vctrs_vctr, double"
+ar01a_97,97: Is person member of HH?,"haven_labelled, vctrs_vctr, double"
+ar01b_97,97: Track respond? (Preprinted,"haven_labelled, vctrs_vctr, double"
+ar02_97,97: Relation to HH head (=ar02b,"haven_labelled, vctrs_vctr, double"
+res93b3,Result 93: Book 3 done by Resp?,"haven_labelled, vctrs_vctr, double"
+res93b4,Result 93: Book 4 done by Resp?,"haven_labelled, vctrs_vctr, double"
+res93b5,Result 93: Book 5 done by Resp?,"haven_labelled, vctrs_vctr, double"
+res93us,Result 93: (US=CA)Health assess,"haven_labelled, vctrs_vctr, double"
+res97b3a,Result 97: Book 3A done by Resp,"haven_labelled, vctrs_vctr, double"
+res97b3b,Result 97: Book 3B done by Resp,"haven_labelled, vctrs_vctr, double"
+res97b3p,Result 97: Book 3P done by Prox,"haven_labelled, vctrs_vctr, double"
+res97b4,Result 97: Book 4 done by Resp?,"haven_labelled, vctrs_vctr, double"
+res97b5,Result 97: Book 5 done by Resp?,"haven_labelled, vctrs_vctr, double"
+pwt93,93 person weight (=ROSTERWT in,numeric
+pwt97l,97 Longitudinal analysis person,numeric
+pwt97x,97 Xsection person weight,numeric
+pwt93in,93 MAIN respondent wt (=RESPWT,numeric
+pwt97inl,97 Longitudinal person wt--93 M,numeric
+pwt93us,93 psn wt for health msrs (=CA_,numeric
+relation93,,numeric
+hhpanel,,numeric
+commid97,Community ID (1997 wave),character
+hwt93,93: HH weight =HHWT224 in IFLS1,numeric
+hwt93smp,93: HH wt for target sample=HHW,numeric
+hwt97l,97: Longitudinal HH weight,numeric
+hwt97x,97 Xsection HH weight (raked->S,numeric
+mover97,Moved between 1993 & 1997?,"haven_labelled, vctrs_vctr, double"
+prov93,,numeric
+dist93,,numeric
+subdist93,,numeric
+urban93,,numeric
+mover,,numeric
+mover_vill,,numeric
+mover_subdist,,numeric
+mover_dist,,numeric
+mover_prov,,numeric
+mover_newprov,,numeric
+int_date,,numeric
+birth_provdist97,,character
+prov_dist97,,character
+prov_dist,,character
+hhid00_9,household id #,character
+pid00,00: person identifier,numeric
+ar01a_00,00: is person member of hh?,numeric
+ar02b_00,00: relation to hh head,numeric
+ar01b_00,00: tracking status,numeric
+ar01i_00,00: status of interview,numeric
+hhid00,2000 household id,character
+pwt00la,00 long. perwt (logit wo prsnt in 97),numeric
+pwt00lb,00 long. perwt (logit w prsnt in 97),numeric
+p939700l,00 long. perwt 93 main resp. 97/00,numeric
+p939700u,00 hlth assess. long. per. wgt,numeric
+pwt00xa,00 xsct. perwt (logit w/o prsnt 97),numeric
+pwt00xb,00 xsct. perwt (logit w/ prsnt 97),numeric
+pw00usxa,00 xsct. perwt-hlth ass.(lgt wo msrd 97),numeric
+pw00usxb,00 xsct. perwt-hlth ass.(lgt w msrd 97),numeric
+age_00,age of resp  in 2000 (constructed),numeric
+bthmonth,birth  month - (constructed) (00),numeric
+bth_year,birth  year - (constructed) (00),numeric
+res00b3a,result 00: book 3a done by resp?,numeric
+res00b3b,result 00: book 3b done by resp?,numeric
+res00b3p,result 00: book 3p done by resp?,numeric
+res00b4,result 00: book 4 done by resp?,numeric
+formt2,pidlink has 2000 t2 tracking form,numeric
+relchild,relation to child,numeric
+res00b5,result 00: book 5 done by resp?,numeric
+res00us,rslt 00: us(hlth) asses. done by resp?,numeric
+res00ek,rslt 00: el(cog.) asses. done by resp?,numeric
+res97us,result 97: (us)health assessmen,numeric
+res97ekm,result 97: assessment-math done,numeric
+res97ekb,result 97: assessmt-bah indones,numeric
+pwt97usl,97 health assessmt longit perso,numeric
+pwt97usx,97 xsection psn wgt-health asse,numeric
+pwt97ekx,97 xsection psn wgt-cognitive a,numeric
+member00,current resident of hh (00),numeric
+module,survey module,character
+hhid98,hhid (from field),character
+pid98,98: person identifier,numeric
+member98,current resident of hh (98),numeric
+relation97,,numeric
+r_activity,,numeric
+r_islampri,,numeric
+r_islamjrhi,,numeric
+r_islamsrhi,,numeric
+r_ethnic,,numeric
+mg_eth,1.000000,"haven_labelled, vctrs_vctr, double"
+sc01,code of province,numeric
+sc05,urban/rural,numeric
+commid00,community id (2000 wave),character
+mover00,moved since last survey?,numeric
+hwt00la,long. hh wgt (w/o found in 97 in logit),numeric
+hwt00lb,long. hh wgt (w/ found in 97 in logit),numeric
+hwt00xa,xsect. hh wgt (w/o found in 97 in logit),numeric
+hwt00xb,xsect. hh wgt (w/ found in 97 in logit),numeric
+prov97,,numeric
+dist97,,numeric
+subdist97,,numeric
+prov97_r,,numeric
+dist97_r,,numeric
+subdist97_r,,numeric
+prov_r,,numeric
+dist_r,,numeric
+subdist_r,,numeric
+split97,,numeric
+split98,,numeric
+split00,,numeric
+birth_provdist00,,character
+prov_dist00,,character
+ar01a_07,Is HH member still live in this HH,numeric
+ar02_07,Relation to HH Head in last interview,numeric
+ar01b_07,Tracking Status,numeric
+ar02b_07,Relation to HH Head (2000),numeric
+ar01i_07,Status of interview,numeric
+hhid07,07: HH identifier,character
+pid07,07: person indentifier,numeric
+member07,current resident of HH (07),numeric
+age_07,age of resp in 2007 (constructed),numeric
+bth_mnth,Birth  month - (constructed) (07),numeric
+res07b3a,result 07: Book 3A completed by resp?,numeric
+res07b3b,result 07: Book 3B completed by resp?,numeric
+res07b4,result 07: Book 4 completed by resp?,numeric
+cov8b5,Relation to child,numeric
+res07b5,result 07: Book 5 completed by resp?,numeric
+res07us,result 07: Book US completed by resp?,numeric
+res07bk1,result 07: Book EK1 completed by resp?,numeric
+res07bk2,result 07: Book EK2 completed by resp?,numeric
+died07,died between 2000 and 2007,numeric
+calive07,contacted alive in 2007,numeric
+res07bp,interview of book i,numeric
+mresp07,main respondent 2007,numeric
+msrd07,measured in 2007,numeric
+pwt07la,IFLS4 longit. weight for 93 HHM found 07,numeric
+mrsp9307,"HHM interviewed in 1993,1997,2000,2007",numeric
+pw9307l,IFLS4 longit. interview lbs 93/97/00/07,numeric
+pw9307lr,IFLS4 longit. roster lbs for 93/97/00/07,numeric
+msrd9307,"HHM measured in 1993,1997,2000,2007",numeric
+pw9307ul,IFLS4 longit. measure lbs 93/97/00/07,numeric
+pwt07xa,IFLS4 X-section  weight w/ attrition,numeric
+pwt07x_,IFLS4 X-section  weight w/o attrition,numeric
+pw07usxa,IFLS4 person X-section lsb w/ attrition,numeric
+pw07usx,IFLS4 person X-section lbs w/o attrition,numeric
+relation00,,numeric
+r_adultc,,numeric
+sc010700,Prov 2007 in 2000 BPS code,numeric
+sc010707,Prov 2007 in 2007 BPS code,numeric
+hwt07xa,IFLS3 ind:X-section weight w/ attrition,numeric
+hwt07x_,IFLS3 ind:X-section weight w/o attrition,numeric
+hwt07la,"2007 longit: HH weight, with attrition",numeric
+hwt07l_,2007 longit: HH weight without attrition,numeric
+hwt9307l,Longit. HH weight for HH in 93-97-00-07,numeric
+commid07,Community ID 2007,character
+mover07,Moved since last survey (2000),numeric
+prov00,,numeric
+dist00,,numeric
+subdist00,,numeric
+prov00_r,,numeric
+dist00_r,,numeric
+subdist00_r,,numeric
+split07,,numeric
+birth_provdist07,,character
+prov_dist07,,character
+ar01a_14,14: HH member still lives in this household,"haven_labelled, vctrs_vctr, double"
+ar02_14,14: Relation to HH Head last interview,"haven_labelled, vctrs_vctr, double"
+hhid14,2014 Household ID,character
+pid14,2014 PID,numeric
+ar02b_14,14: Relation to HH Head,"haven_labelled, vctrs_vctr, double"
+ar01b_14,14: Tracking Status,"haven_labelled, vctrs_vctr, double"
+ar01i_14,14: status of interview,"haven_labelled, vctrs_vctr, double"
+bg_dob,Date of Birth (constructed) (14),numeric
+bth_month,Birth  month - (constructed) (14),"haven_labelled, vctrs_vctr, double"
+res07bek1,result 07: Book EK1 completed by resp?,"haven_labelled, vctrs_vctr, double"
+res07bek2,result 07: Book EK2 completed by resp?,"haven_labelled, vctrs_vctr, double"
+contactalive07,contacted alive in 2007,numeric
+mainresp07,main respondent 2007,numeric
+measured07,measured in 2007,numeric
+mnresp93970007,"HHM interviewed in 1993,1997,2000,2007",numeric
+pwt93_97_00_07l,"IFLS4 person longit. weight for being interviewed in 1993,1997,2000,2007 w/ attr",numeric
+pwt939700_07lr,"IFLS4 person longit. weight for being in roster in 1993,1997,2000,2007 w/ attrit",numeric
+msured93970007,"HHM measured in 1993,1997,2000,2007",numeric
+pwt93970007usl,"IFLS4 person longit. weight for being measured in 1993,1997,2000,2007 w/ attriti",numeric
+pwt07usxa,IFLS4 person cross-section US weight w/ attrition correction,numeric
+pwt07usx_,IFLS4 person cross-section US weight w/o attrition correction,numeric
+version,IFLS 5 release number,numeric
+member14,current resident of HH (14),"haven_labelled, vctrs_vctr, double"
+age_14,age of resp in 2014 (constructed),numeric
+res14b3a,result 14: Book 3A completed by resp?,"haven_labelled, vctrs_vctr, double"
+res14b3b,result 14: Book 3B completed by resp?,"haven_labelled, vctrs_vctr, double"
+res14b4,result 14: Book 4 completed by resp?,"haven_labelled, vctrs_vctr, double"
+res14b5,result 14: Book 5 completed by resp?,"haven_labelled, vctrs_vctr, double"
+res14us,result 14: Book US completed by resp?,"haven_labelled, vctrs_vctr, double"
+res14bek,result 14: Book EK1 completed by resp?,"haven_labelled, vctrs_vctr, double"
+hhid14_9,2014 Household ID (9-digit),character
+pwt14xa,IFLS5 X-section member weight w/ attrition correction,numeric
+pwt14x_,IFLS5 X-section member weight w/o attrition correction,numeric
+pwt14usxa,IFLS5 cross-section US weight w/ attrition correction,numeric
+pwt14usx_,IFLS5 cross-section US weight w/o attrition correction,numeric
+pwt14la,IFLS5 person longit. weight for 1993 hhm found in 2014 w/ attrition correction,numeric
+pwt_5_waves_l,IFLS5 person longit. weight for being interviewed in 1993 thru 2014 w/ attrition,numeric
+pwt_5_waves_lr,IFLS5 person longit. weight for being in roster in 1993 thru 2014 w/ attrition c,numeric
+pwt_5_waves_usl,IFLS5 person longit. weight for being measured in 1993 thru 2014 w/ attrition co,numeric
+commid14,Community ID (2014 wave),character
+mover14,Moved between 2007 and 2014,"haven_labelled, vctrs_vctr, double"
+urban1,,numeric
+birth_provdist14,,character
+prov_dist14,,character
+commid12,Community ID,character
+hhid12,idrtk.Identification,character
+pid12,ar00a.Person Identification,numeric
+age_k,ar09.Age now,"haven_labelled, vctrs_vctr, double"
+age,cov3b5.Age of responden,"haven_labelled, vctrs_vctr, double"
+pwt,Person weight,numeric
+pwtus,Person weight for us module,numeric
+resb3a,c13a.Interview of book IIIA,"haven_labelled, vctrs_vctr, double"
+resb3b,c13b.Interview of book IIIB,"haven_labelled, vctrs_vctr, double"
+resb3p,c1p.Interview of book I,"haven_labelled, vctrs_vctr, double"
+resb4,c1b4.Interview of book IV,"haven_labelled, vctrs_vctr, double"
+resb5,c1b5.Interview of book V,"haven_labelled, vctrs_vctr, double"
+resbus,c1us.Result of interview,"haven_labelled, vctrs_vctr, double"
+sc01n,sc01n.Name of Province,character
+hwt,Household weight,numeric
+split12,,numeric
+birth_provdist12,,character
+prov_dist12,,character
+prov_dis,,character
+male,,numeric
+t1,,numeric
+t2,,numeric
+t3,,numeric
+wave_year,,character
+mom_pidlink,,character
+dad_pidlink,,character
+muslim,,numeric
+r0_ethnic,,numeric
+eth_java,,numeric
+dob_y,,numeric
+dob_m,,numeric
